@@ -15,14 +15,25 @@ public class DataAccess {
 		
 	}
 	public void connectToServer() throws Exception{
-		
 		Class.forName("com.mysql.cj.jdbc.Driver");
-		cn=DriverManager.getConnection("jdbc:mysql://localhost:3306/kiraneventmanagement","root","vaishu");
 		
+		String url = System.getenv("DB_URL");
+		String user = System.getenv("DB_USER");
+		String pass = System.getenv("DB_PASSWORD");
+		
+		// Fallback to local MySQL if Vercel environment variables are not set
+		if (url == null || url.isEmpty()) {
+			url = "jdbc:mysql://localhost:3306/kiraneventmanagement";
+			user = "root";
+			pass = "root";
+		}
+		
+		cn = DriverManager.getConnection(url, user, pass);
 	}
 	public void closeConnection() throws Exception{
-		
-		cn.close();		
+		if (cn != null && !cn.isClosed()) {
+			cn.close();
+		}
 	}
 	//execute insert,update and delete command
 	//insert into stud values(?,?,?)
