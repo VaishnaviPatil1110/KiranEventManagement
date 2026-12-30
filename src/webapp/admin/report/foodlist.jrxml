@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.6.0.final using JasperReports Library version 6.6.0  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="foodlist" pageWidth="595" pageHeight="842" columnWidth="535" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="ba889bb0-bd2f-4fe6-9819-ceacb3f64f5d">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="DataAdapter.xml"/>
+	<queryString language="SQL">
+		<![CDATA[select * from foodmanage]]>
+	</queryString>
+	<field name="FoodId" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.label" value="FoodId"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="foodmanage"/>
+	</field>
+	<field name="FoodName" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.label" value="FoodName"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="foodmanage"/>
+	</field>
+	<field name="FoodCost" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.label" value="FoodCost"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="foodmanage"/>
+	</field>
+	<background>
+		<band/>
+	</background>
+	<title>
+		<band height="72">
+			<frame>
+				<reportElement mode="Opaque" x="-20" y="-20" width="595" height="92" backcolor="#006699" uuid="8bfe5323-a6c1-463b-9421-51e390e79b81"/>
+				<staticText>
+					<reportElement x="20" y="20" width="234" height="43" forecolor="#FFFFFF" uuid="d9b634c7-0067-40f8-9c73-2a7ae26a14ef"/>
+					<textElement>
+						<font size="34" isBold="true"/>
+					</textElement>
+					<text><![CDATA[FoodItems List]]></text>
+				</staticText>
+				<staticText>
+					<reportElement x="395" y="43" width="180" height="20" forecolor="#FFFFFF" uuid="c8f62bee-b626-433c-97f9-d2f1fd1d99e2"/>
+					<textElement textAlignment="Right">
+						<font size="14" isBold="false"/>
+					</textElement>
+					<text><![CDATA[Kiran Event Management]]></text>
+				</staticText>
+			</frame>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="13"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="21">
+			<line>
+				<reportElement x="-20" y="20" width="595" height="1" forecolor="#666666" uuid="21f0bbb0-6b9c-4f3d-b17e-73099ef9c683"/>
+			</line>
+			<staticText>
+				<reportElement mode="Opaque" x="0" y="0" width="185" height="20" forecolor="#006699" backcolor="#E6E6E6" uuid="31be6841-3fad-4f90-8887-4fd9262662fc">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="bb4c16b8-8e42-4b94-87a4-561e0826231e"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FoodId]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="185" y="0" width="185" height="20" forecolor="#006699" backcolor="#E6E6E6" uuid="c3f0c9aa-69f5-4dd8-b6c1-eaf13f344fcb">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="46ce360e-ab72-4373-ae71-380bf8f93892"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FoodName]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="370" y="0" width="185" height="20" forecolor="#006699" backcolor="#E6E6E6" uuid="f5c6c25e-c340-4cc9-bea5-5635d22bbb52">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="63ef33fc-84fa-4dff-b464-d103073ed34a"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FoodCost]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="19" width="555" height="1" uuid="250c7e8d-f549-45a0-9716-de7ff874a807"/>
+			</line>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="0" y="0" width="185" height="20" uuid="753f26d7-4cec-499c-b7af-4124cc58a32b">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="bb4c16b8-8e42-4b94-87a4-561e0826231e"/>
+				</reportElement>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{FoodId}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="185" y="0" width="185" height="20" uuid="7c45ba03-d6bc-4bf5-b3d0-68ff90e3a653">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="46ce360e-ab72-4373-ae71-380bf8f93892"/>
+				</reportElement>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{FoodName}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="370" y="0" width="185" height="20" uuid="a64244ab-2657-4a85-b856-c52243963e13">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="63ef33fc-84fa-4dff-b464-d103073ed34a"/>
+				</reportElement>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{FoodCost}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band/>
+	</columnFooter>
+	<pageFooter>
+		<band height="17">
+			<textField>
+				<reportElement mode="Opaque" x="0" y="4" width="515" height="13" backcolor="#E6E6E6" uuid="4fb62fbe-41b4-4602-a4b6-3c5b7ecab0ab"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report">
+				<reportElement mode="Opaque" x="515" y="4" width="40" height="13" backcolor="#E6E6E6" uuid="055c15c7-bf0b-4702-95a2-e11a11363c96"/>
+				<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="0" y="4" width="100" height="13" uuid="b2eb52d9-e68f-4b49-8a0f-ba8e5e367db3"/>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band/>
+	</summary>
+</jasperReport>

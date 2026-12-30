@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.6.0.final using JasperReports Library version 6.6.0  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="eqlist" pageWidth="595" pageHeight="842" columnWidth="535" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="23466dc7-5932-42e0-b6ce-dd9a271bc103">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="DataAdapter.xml"/>
+	<queryString language="SQL">
+		<![CDATA[select * from equipmentmanage]]>
+	</queryString>
+	<field name="EqId" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.label" value="EqId"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="equipmentmanage"/>
+	</field>
+	<field name="EqName" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.label" value="EqName"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="equipmentmanage"/>
+	</field>
+	<field name="EqCost" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.label" value="EqCost"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="equipmentmanage"/>
+	</field>
+	<background>
+		<band/>
+	</background>
+	<title>
+		<band height="72">
+			<frame>
+				<reportElement mode="Opaque" x="-20" y="-20" width="595" height="92" backcolor="#006699" uuid="314ffb27-97a4-42a2-8c14-7cb4e75e26d2"/>
+				<staticText>
+					<reportElement x="20" y="20" width="320" height="43" forecolor="#FFFFFF" uuid="264738cb-5d7e-4260-9f24-07ef6981a0b0"/>
+					<textElement>
+						<font size="34" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Equipment List]]></text>
+				</staticText>
+				<staticText>
+					<reportElement x="395" y="43" width="180" height="20" forecolor="#FFFFFF" uuid="a99ea323-5d64-4ba1-bced-2af27083acd9"/>
+					<textElement textAlignment="Right">
+						<font size="14" isBold="false"/>
+					</textElement>
+					<text><![CDATA[Kiran Event Management]]></text>
+				</staticText>
+			</frame>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="13"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="21">
+			<line>
+				<reportElement x="-20" y="20" width="595" height="1" forecolor="#666666" uuid="b2842692-8da4-453c-a82f-a3b2b6bcbee5"/>
+			</line>
+			<staticText>
+				<reportElement mode="Opaque" x="0" y="0" width="185" height="20" forecolor="#006699" backcolor="#E6E6E6" uuid="4badb39d-ba54-47ab-8ce6-7e8165094f14">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0d6b37c2-edc4-4762-8114-865993cc82e7"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font size="14" isBold="true" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[EqId]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="185" y="0" width="185" height="20" forecolor="#006699" backcolor="#E6E6E6" uuid="af7ae170-639d-4cda-bf6c-457ede36f06b">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="42865984-f9f2-43b2-97fa-9cc2c4b94fec"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[EqName]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="370" y="0" width="185" height="20" forecolor="#006699" backcolor="#E6E6E6" uuid="2a6fe988-0fb4-44e2-a777-4e7a30bb265e">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="543c1e0f-3615-46e9-89ee-e07edd819bb8"/>
+				</reportElement>
+				<textElement textAlignment="Left">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[EqCost]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="19" width="555" height="1" uuid="deea6d18-c7fe-443f-a98e-46b16a967c68"/>
+			</line>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="0" y="0" width="185" height="20" uuid="f90d3435-eae8-4fa5-b156-436d45773918">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0d6b37c2-edc4-4762-8114-865993cc82e7"/>
+				</reportElement>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{EqId}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="185" y="0" width="185" height="20" uuid="08853cc6-09f3-4284-8446-5c1f7bf9ee91">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="42865984-f9f2-43b2-97fa-9cc2c4b94fec"/>
+				</reportElement>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{EqName}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="370" y="0" width="185" height="20" uuid="c96b0170-ffcd-4761-9ce1-26324a8eccfa">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="543c1e0f-3615-46e9-89ee-e07edd819bb8"/>
+				</reportElement>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{EqCost}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band/>
+	</columnFooter>
+	<pageFooter>
+		<band height="17">
+			<textField>
+				<reportElement mode="Opaque" x="0" y="4" width="515" height="13" backcolor="#E6E6E6" uuid="3a1dbafa-064b-4fe9-a20a-e935c606604f"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report">
+				<reportElement mode="Opaque" x="515" y="4" width="40" height="13" backcolor="#E6E6E6" uuid="9f3c1522-5879-40d3-8319-bc210e10661c"/>
+				<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="0" y="4" width="100" height="13" uuid="af975e67-bd54-422a-bb93-ed2fa9f81330"/>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band/>
+	</summary>
+</jasperReport>
