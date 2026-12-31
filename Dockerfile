@@ -16,5 +16,8 @@ RUN mkdir -p /usr/local/tomcat/webapps/ROOT/WEB-INF/classes && \
     -d /usr/local/tomcat/webapps/ROOT/WEB-INF/classes @/tmp/sources.txt && \
     rm -rf /tmp/src /tmp/sources.txt
 
+# जुन्या /KiranEventManagement/css आणि images च्या लिंक्स चालण्यासाठी प्रत तयार करा
+RUN cp -r /usr/local/tomcat/webapps/ROOT /usr/local/tomcat/webapps/KiranEventManagement
+
 EXPOSE 8080
 CMD ["catalina.sh", "run"]
