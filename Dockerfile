@@ -20,8 +20,7 @@ RUN mkdir -p /usr/local/tomcat/webapps/ROOT/WEB-INF/classes && \
 # CSS आणि Images साठी KiranEventManagement प्रत तयार करा
 RUN cp -r /usr/local/tomcat/webapps/ROOT /usr/local/tomcat/webapps/KiranEventManagement
 
-# तुमची SQL फाईल आणि स्टार्टअप स्क्रिप्ट कॉपी करा
-COPY *.sql /tmp/db.sql
+# स्टार्टअप स्क्रिप्ट कॉपी करा
 COPY start.sh /start.sh
 RUN chmod +x /start.sh
 
