@@ -1,6 +1,6 @@
-FROM tomcat:9.0-jdk17-temurin
+FROM tomcat:9.0-jdk17
 
-# Tomcat मधील जुने डिफॉल्ट ॲप्स काढून टाका
+# जुन्या डिफॉल्ट फाईल्स काढून टाका
 RUN rm -rf /usr/local/tomcat/webapps/*
 
 # तुमचे सर्व JSP, HTML, CSS, Images आणि WEB-INF थेट ROOT मध्ये कॉपी करा
