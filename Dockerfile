@@ -6,11 +6,15 @@ RUN rm -rf /usr/local/tomcat/webapps/*
 # तुमचे सर्व JSP, HTML, CSS, Images आणि WEB-INF थेट ROOT मध्ये कॉपी करा
 COPY src/webapp /usr/local/tomcat/webapps/ROOT
 
-# Java च्या .java फाईल्स कंपाईल करून WEB-INF/classes मध्ये ठेवा
+# Java च्या .java फाईल्स तात्पुरत्या /tmp/src मध्ये कॉपी करा
+COPY src /tmp/src
+
+# Java फाईल्स कंपाईल करून WEB-INF/classes मध्ये ठेवा आणि तात्पुरते फोल्डर डिलीट करा
 RUN mkdir -p /usr/local/tomcat/webapps/ROOT/WEB-INF/classes && \
-    find src -name "*.java" > /tmp/sources.txt && \
+    find /tmp/src -name "*.java" > /tmp/sources.txt && \
     javac -cp "/usr/local/tomcat/lib/servlet-api.jar:/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/*" \
-    -d /usr/local/tomcat/webapps/ROOT/WEB-INF/classes @/tmp/sources.txt
+    -d /usr/local/tomcat/webapps/ROOT/WEB-INF/classes @/tmp/sources.txt && \
+    rm -rf /tmp/src /tmp/sources.txt
 
 EXPOSE 8080
 CMD ["catalina.sh", "run"]
